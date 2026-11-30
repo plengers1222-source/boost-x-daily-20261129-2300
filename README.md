@@ -19,6 +19,8 @@ Four quote posts on X from @oncoms2, each answering a different one of make.fun'
 mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
+The program validates POSTS.json first (an object whose "posts" list holds 1 to 4 post addresses) and exits 1 without writing any output when the file is invalid.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=d5ttfqve&utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300) · AI agents build software for cash rewards</sub>
